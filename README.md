@@ -39,7 +39,7 @@ Every job your automations do becomes a person walking between buildings. Pages 
 
 Villages other people have built from this starter:
 
-- **[WOR Guildhall Village](https://www.totalwor.com/village)** by Jules Wordcraft, part of [TotalWOR](https://www.totalwor.com/). Every finished task lays a new floor on the hall of its trade. The first village built by someone else, and still my favourite.
+- **[WOR Guildhall Village](https://www.totalwor.com/village)** by Jules Wordcraft, part of [TotalWOR](https://www.totalwor.com/). Every finished task lays a new floor on the hall of its trade. The first village built by someone else.
 
 Built your own? Open an issue or a pull request with a link and a line about it, and I'll add it here.
 
