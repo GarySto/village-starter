@@ -46,3 +46,7 @@ Built your own? Open an issue or a pull request with a link and a line about it,
 ## Credit
 
 Built by [Gary Stow](https://garystow.co.uk/). MIT licence: use it however you like. If you share your village, a link back to the guide is appreciated, and I would love to see it.
+
+## Support
+
+Village Starter is free and always will be. If it helped you, you can support the work at **[ko-fi.com/garystow](https://ko-fi.com/garystow)**.
